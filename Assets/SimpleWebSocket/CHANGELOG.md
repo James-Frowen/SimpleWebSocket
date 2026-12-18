@@ -1,3 +1,10 @@
+## [5.1.1](https://github.com/James-Frowen/SimpleWebSocket/compare/v5.1.0...v5.1.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* updating simplewebtransport to v3.2.1 ([0f5973f](https://github.com/James-Frowen/SimpleWebSocket/commit/0f5973f6437b75b6039ec3d6c60a209145a817f3))
+
 # [5.1.0](https://github.com/James-Frowen/SimpleWebSocket/compare/v5.0.1...v5.1.0) (2026-09-01)
 
 
