@@ -11,7 +11,7 @@
     },
     "dependencies": {
         "com.miragenet.mirage": "158.3.7",
-        "com.james-frowen.simplewebtransport": "3.1.0"
+        "com.james-frowen.simplewebtransport": "3.2.1"
     },
     "samples": []
 }
